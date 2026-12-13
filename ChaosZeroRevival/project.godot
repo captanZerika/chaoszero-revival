@@ -1,0 +1,42 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+
+config_version=5
+
+[application]
+
+config/name="Chaos Zero Revival"
+config/description="Fan-made offline roguelike deckbuilder (Godot 4)."
+run/main_scene="res://Scenes/MainMenu/MainMenu.tscn"
+run/low_processor_mode=true
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.png"
+config/quit_on_go_back=false
+
+[autoload]
+
+Data="*res://Scripts/Core/game_data.gd"
+Game="*res://Scripts/Core/game_state.gd"
+Sfx="*res://Scripts/Core/sfx.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+textures/default_filters/use_nearest_mipmap_filter=false
